@@ -1,0 +1,8 @@
+requirements.txt
+*.py
+scripts/*.py
+**/__pycache__/**
+*.parquet
+.env
+.venv/**
+venv/**

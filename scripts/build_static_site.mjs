@@ -11,7 +11,7 @@ for (const dir of ['dashboard', 'data', 'docs']) {
   }
 }
 
-for (const file of ['index.html', 'README.md', 'requirements.txt']) {
+for (const file of ['index.html', 'README.md']) {
   if (existsSync(file)) {
     copyFileSync(file, join(dist, file));
   }
