@@ -1,0 +1,27 @@
+scrape_date,platform,method,url,status,rows_returned,elapsed_ms,notes
+2026-06-10,X/Twitter,byob_logged_in_chrome_search,https://x.com/search?q=indomie%20mahal&src=typed_query&f=live,ok,45,25111,Visible text extracted from logged-in Chrome session; not official API.
+2026-06-10,X/Twitter,byob_logged_in_chrome_search,https://x.com/search?q=harga%20indomie%20naik&src=typed_query&f=live,ok,0,17488,Visible text extracted from logged-in Chrome session; not official API.
+2026-06-10,X/Twitter,byob_logged_in_chrome_search,https://x.com/search?q=indomie%20makin%20mahal&src=typed_query&f=live,ok,0,19190,Visible text extracted from logged-in Chrome session; not official API.
+2026-06-10,X/Twitter,byob_logged_in_chrome_search,https://x.com/search?q=mie%20instan%20mahal&src=typed_query&f=live,ok,0,18394,Visible text extracted from logged-in Chrome session; not official API.
+2026-06-10,X/Twitter,byob_logged_in_chrome_search,https://x.com/search?q=indomie%20kecil&src=typed_query&f=live,ok,45,16959,Visible text extracted from logged-in Chrome session; not official API.
+2026-06-10,X/Twitter,byob_logged_in_chrome_search,https://x.com/search?q=indomie%20shrinkflation&src=typed_query&f=live,ok,0,18726,Visible text extracted from logged-in Chrome session; not official API.
+2026-06-10,TikTok,byob_logged_in_chrome_search,https://www.tiktok.com/search?q=indomie%20mahal,ok,0,17803,Visible text extracted from logged-in Chrome session; not official API.
+2026-06-10,TikTok,byob_logged_in_chrome_search,https://www.tiktok.com/search?q=harga%20indomie%20naik,ok,21,30719,Visible text extracted from logged-in Chrome session; not official API.
+2026-06-10,TikTok,byob_logged_in_chrome_search,https://www.tiktok.com/search?q=indomie%20makin%20mahal,ok,0,18326,Visible text extracted from logged-in Chrome session; not official API.
+2026-06-10,TikTok,byob_logged_in_chrome_search,https://www.tiktok.com/search?q=mie%20instan%20mahal,ok,32,24742,Visible text extracted from logged-in Chrome session; not official API.
+2026-06-10,TikTok,byob_logged_in_chrome_search,https://www.tiktok.com/search?q=indomie%20kecil,ok,16,25462,Visible text extracted from logged-in Chrome session; not official API.
+2026-06-10,Instagram,byob_logged_in_chrome_search,https://www.instagram.com/explore/search/keyword/?q=indomie%20mahal,ok,0,15249,Visible text extracted from logged-in Chrome session; not official API.
+2026-06-10,Instagram,byob_logged_in_chrome_search,https://www.instagram.com/explore/search/keyword/?q=harga%20indomie%20naik,ok,0,17708,Visible text extracted from logged-in Chrome session; not official API.
+2026-06-10,Instagram,byob_logged_in_chrome_search,https://www.instagram.com/explore/search/keyword/?q=indomie%20makin%20mahal,ok,1,19591,Visible text extracted from logged-in Chrome session; not official API.
+2026-06-10,Instagram,byob_logged_in_chrome_search,https://www.instagram.com/explore/search/keyword/?q=mie%20instan%20mahal,ok,2,19639,Visible text extracted from logged-in Chrome session; not official API.
+2026-06-10,Instagram,byob_logged_in_chrome_search,https://www.instagram.com/explore/search/keyword/?q=indomie%20kecil,ok,1,17559,Visible text extracted from logged-in Chrome session; not official API.
+2026-06-10,Threads,byob_logged_in_chrome_search,https://www.threads.net/search?q=indomie%20mahal,ok,0,19904,Visible text extracted from logged-in Chrome session; not official API.
+2026-06-10,Threads,byob_logged_in_chrome_search,https://www.threads.net/search?q=harga%20indomie%20naik,ok,0,19884,Visible text extracted from logged-in Chrome session; not official API.
+2026-06-10,Threads,byob_logged_in_chrome_search,https://www.threads.net/search?q=indomie%20makin%20mahal,ok,0,25358,Visible text extracted from logged-in Chrome session; not official API.
+2026-06-10,Threads,byob_logged_in_chrome_search,https://www.threads.net/search?q=mie%20instan%20mahal,ok,0,32088,Visible text extracted from logged-in Chrome session; not official API.
+2026-06-10,Threads,byob_logged_in_chrome_search,https://www.threads.net/search?q=indomie%20kecil,ok,0,22053,Visible text extracted from logged-in Chrome session; not official API.
+2026-06-10,Facebook,byob_logged_in_chrome_search,https://www.facebook.com/search/posts?q=indomie%20mahal,ok,0,22873,Visible text extracted from logged-in Chrome session; not official API.
+2026-06-10,Facebook,byob_logged_in_chrome_search,https://www.facebook.com/search/posts?q=harga%20indomie%20naik,ok,5,28322,Visible text extracted from logged-in Chrome session; not official API.
+2026-06-10,Facebook,byob_logged_in_chrome_search,https://www.facebook.com/search/posts?q=indomie%20makin%20mahal,ok,0,25085,Visible text extracted from logged-in Chrome session; not official API.
+2026-06-10,Facebook,byob_logged_in_chrome_search,https://www.facebook.com/search/posts?q=mie%20instan%20mahal,ok,8,24857,Visible text extracted from logged-in Chrome session; not official API.
+2026-06-10,Facebook,byob_logged_in_chrome_search,https://www.facebook.com/search/posts?q=indomie%20kecil,ok,24,24577,Visible text extracted from logged-in Chrome session; not official API.

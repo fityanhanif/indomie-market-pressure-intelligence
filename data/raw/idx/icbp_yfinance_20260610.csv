@@ -1,0 +1,39 @@
+scrape_date,source,dataset,period,metric,value,unit,source_url
+2026-06-10,Yahoo Finance,price,2026-05-28,close,6875.0,IDR/share,https://finance.yahoo.com/quote/ICBP.JK/
+2026-06-10,Yahoo Finance,price,2026-05-28,volume,0.0,shares,https://finance.yahoo.com/quote/ICBP.JK/
+2026-06-10,Yahoo Finance,price,2026-05-29,close,7100.0,IDR/share,https://finance.yahoo.com/quote/ICBP.JK/
+2026-06-10,Yahoo Finance,price,2026-05-29,volume,5777900.0,shares,https://finance.yahoo.com/quote/ICBP.JK/
+2026-06-10,Yahoo Finance,price,2026-06-02,close,6800.0,IDR/share,https://finance.yahoo.com/quote/ICBP.JK/
+2026-06-10,Yahoo Finance,price,2026-06-02,volume,9456000.0,shares,https://finance.yahoo.com/quote/ICBP.JK/
+2026-06-10,Yahoo Finance,price,2026-06-03,close,6525.0,IDR/share,https://finance.yahoo.com/quote/ICBP.JK/
+2026-06-10,Yahoo Finance,price,2026-06-03,volume,9366000.0,shares,https://finance.yahoo.com/quote/ICBP.JK/
+2026-06-10,Yahoo Finance,price,2026-06-04,close,6625.0,IDR/share,https://finance.yahoo.com/quote/ICBP.JK/
+2026-06-10,Yahoo Finance,price,2026-06-04,volume,8176900.0,shares,https://finance.yahoo.com/quote/ICBP.JK/
+2026-06-10,Yahoo Finance,price,2026-06-05,close,6450.0,IDR/share,https://finance.yahoo.com/quote/ICBP.JK/
+2026-06-10,Yahoo Finance,price,2026-06-05,volume,7736900.0,shares,https://finance.yahoo.com/quote/ICBP.JK/
+2026-06-10,Yahoo Finance,price,2026-06-08,close,6000.0,IDR/share,https://finance.yahoo.com/quote/ICBP.JK/
+2026-06-10,Yahoo Finance,price,2026-06-08,volume,3951800.0,shares,https://finance.yahoo.com/quote/ICBP.JK/
+2026-06-10,Yahoo Finance,price,2026-06-09,close,6325.0,IDR/share,https://finance.yahoo.com/quote/ICBP.JK/
+2026-06-10,Yahoo Finance,price,2026-06-09,volume,4113300.0,shares,https://finance.yahoo.com/quote/ICBP.JK/
+2026-06-10,Yahoo Finance,price,2026-06-10,close,6275.0,IDR/share,https://finance.yahoo.com/quote/ICBP.JK/
+2026-06-10,Yahoo Finance,price,2026-06-10,volume,8677100.0,shares,https://finance.yahoo.com/quote/ICBP.JK/
+2026-06-10,Yahoo Finance,financials,2025-12-31,Total Revenue,74850923000000.0,IDR,https://finance.yahoo.com/quote/ICBP.JK/financials/
+2026-06-10,Yahoo Finance,financials,2024-12-31,Total Revenue,72597188000000.0,IDR,https://finance.yahoo.com/quote/ICBP.JK/financials/
+2026-06-10,Yahoo Finance,financials,2023-12-31,Total Revenue,67909901000000.0,IDR,https://finance.yahoo.com/quote/ICBP.JK/financials/
+2026-06-10,Yahoo Finance,financials,2022-12-31,Total Revenue,64797516000000.0,IDR,https://finance.yahoo.com/quote/ICBP.JK/financials/
+2026-06-10,Yahoo Finance,financials,2025-12-31,Cost Of Revenue,48490503000000.0,IDR,https://finance.yahoo.com/quote/ICBP.JK/financials/
+2026-06-10,Yahoo Finance,financials,2024-12-31,Cost Of Revenue,45704099000000.0,IDR,https://finance.yahoo.com/quote/ICBP.JK/financials/
+2026-06-10,Yahoo Finance,financials,2023-12-31,Cost Of Revenue,42783641000000.0,IDR,https://finance.yahoo.com/quote/ICBP.JK/financials/
+2026-06-10,Yahoo Finance,financials,2022-12-31,Cost Of Revenue,43005230000000.0,IDR,https://finance.yahoo.com/quote/ICBP.JK/financials/
+2026-06-10,Yahoo Finance,financials,2025-12-31,Gross Profit,26360420000000.0,IDR,https://finance.yahoo.com/quote/ICBP.JK/financials/
+2026-06-10,Yahoo Finance,financials,2024-12-31,Gross Profit,26893089000000.0,IDR,https://finance.yahoo.com/quote/ICBP.JK/financials/
+2026-06-10,Yahoo Finance,financials,2023-12-31,Gross Profit,25126260000000.0,IDR,https://finance.yahoo.com/quote/ICBP.JK/financials/
+2026-06-10,Yahoo Finance,financials,2022-12-31,Gross Profit,21792286000000.0,IDR,https://finance.yahoo.com/quote/ICBP.JK/financials/
+2026-06-10,Yahoo Finance,financials,2025-12-31,Normalized EBITDA,16231567000000.0,IDR,https://finance.yahoo.com/quote/ICBP.JK/financials/
+2026-06-10,Yahoo Finance,financials,2024-12-31,Normalized EBITDA,14000301000000.0,IDR,https://finance.yahoo.com/quote/ICBP.JK/financials/
+2026-06-10,Yahoo Finance,financials,2023-12-31,Normalized EBITDA,13827390000000.0,IDR,https://finance.yahoo.com/quote/ICBP.JK/financials/
+2026-06-10,Yahoo Finance,financials,2022-12-31,Normalized EBITDA,10137353000000.0,IDR,https://finance.yahoo.com/quote/ICBP.JK/financials/
+2026-06-10,Yahoo Finance,financials,2025-12-31,Net Income,9224927000000.0,IDR,https://finance.yahoo.com/quote/ICBP.JK/financials/
+2026-06-10,Yahoo Finance,financials,2024-12-31,Net Income,7079369000000.0,IDR,https://finance.yahoo.com/quote/ICBP.JK/financials/
+2026-06-10,Yahoo Finance,financials,2023-12-31,Net Income,6990572000000.0,IDR,https://finance.yahoo.com/quote/ICBP.JK/financials/
+2026-06-10,Yahoo Finance,financials,2022-12-31,Net Income,4587367000000.0,IDR,https://finance.yahoo.com/quote/ICBP.JK/financials/

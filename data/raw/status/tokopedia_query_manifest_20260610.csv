@@ -1,0 +1,27 @@
+scrape_date,source,query,status,rows_returned,notes
+2026-06-10,Tokopedia,indomie goreng,ok,61,max_result=60
+2026-06-10,Tokopedia,indomie goreng original,ok,64,max_result=60
+2026-06-10,Tokopedia,indomie mie goreng,ok,55,max_result=60
+2026-06-10,Tokopedia,indomie goreng spesial,ok,58,max_result=60
+2026-06-10,Tokopedia,indomie goreng jumbo,ok,55,max_result=60
+2026-06-10,Tokopedia,indomie goreng jumbo ayam panggang,ok,46,max_result=60
+2026-06-10,Tokopedia,indomie goreng pedas,ok,53,max_result=60
+2026-06-10,Tokopedia,indomie goreng hot spicy,ok,52,max_result=60
+2026-06-10,Tokopedia,indomie goreng rendang,ok,58,max_result=60
+2026-06-10,Tokopedia,indomie goreng aceh,ok,63,max_result=60
+2026-06-10,Tokopedia,indomie goreng cabe ijo,ok,54,max_result=60
+2026-06-10,Tokopedia,indomie goreng sambal matah,ok,67,max_result=60
+2026-06-10,Tokopedia,indomie goreng iga penyet,ok,56,max_result=60
+2026-06-10,Tokopedia,indomie goreng cakalang,ok,56,max_result=60
+2026-06-10,Tokopedia,indomie goreng 1 dus,ok,60,max_result=60
+2026-06-10,Tokopedia,indomie goreng isi 40,ok,52,max_result=60
+2026-06-10,Tokopedia,indomie goreng karton,ok,61,max_result=60
+2026-06-10,Tokopedia,indomie goreng dus,ok,62,max_result=60
+2026-06-10,Tokopedia,indomie goreng 5 pcs,ok,55,max_result=60
+2026-06-10,Tokopedia,indomie goreng 10 pcs,ok,61,max_result=60
+2026-06-10,Tokopedia,indomie goreng 1 pcs,ok,64,max_result=60
+2026-06-10,Tokopedia,indomie per bungkus,ok,67,max_result=60
+2026-06-10,Tokopedia,indomie official goreng,ok,70,max_result=60
+2026-06-10,Tokopedia,indomie goreng murah,ok,58,max_result=60
+2026-06-10,Tokopedia,mie instan indomie goreng,ok,60,max_result=60
+2026-06-10,Tokopedia,DEDUPLICATION,ok,1468,raw_before_dedupe=1468; duplicates_removed=0

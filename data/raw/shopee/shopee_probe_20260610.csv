@@ -1,0 +1,3 @@
+scrape_date,platform,url,http_status,response_sample
+2026-06-10,Shopee,https://shopee.co.id/api/v4/search/search_items?by=relevancy&keyword=indomie%20goreng&limit=20&newest=0&order=desc&page_type=search&scenario=PAGE_GLOBAL_SEARCH&version=2,403,"{""is_customized"":false,""is_login"":false,""action_type"":2,""error"":90309999,""tracking_id"":""834aa3c1493-89b7-4552-be03-01abd269ede4""} "
+2026-06-10,Shopee,https://shopee.co.id/api/v4/item/get?itemid=3405869273&shopid=24145514,403,"{""is_customized"":false,""is_login"":false,""action_type"":2,""error"":90309999,""tracking_id"":""2322d9eb535-c37a-46c1-a520-e7d874385111""} "

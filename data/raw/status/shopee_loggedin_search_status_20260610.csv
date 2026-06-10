@@ -1,0 +1,2 @@
+scrape_date,source,query,status,rows_returned,total_count,notes
+2026-06-10,Shopee logged-in browser,indomie goreng,ok,60,911,Captured from logged-in Chrome session via Shopee search_items network response.

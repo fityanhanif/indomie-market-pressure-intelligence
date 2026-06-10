@@ -1,0 +1,21 @@
+scrape_date,source,indicator,period,value,unit,raw_value,source_url
+2026-06-10,Bank Indonesia,JISDOR USD/IDR,9 Juni 2026,18141.0,IDR per USD,"Rp18.141,00",https://www.bi.go.id/id/statistik/informasi-kurs/jisdor/default.aspx
+2026-06-10,Bank Indonesia,JISDOR USD/IDR,8 Juni 2026,18171.0,IDR per USD,"Rp18.171,00",https://www.bi.go.id/id/statistik/informasi-kurs/jisdor/default.aspx
+2026-06-10,Bank Indonesia,JISDOR USD/IDR,5 Juni 2026,18039.0,IDR per USD,"Rp18.039,00",https://www.bi.go.id/id/statistik/informasi-kurs/jisdor/default.aspx
+2026-06-10,Bank Indonesia,JISDOR USD/IDR,4 Juni 2026,18039.0,IDR per USD,"Rp18.039,00",https://www.bi.go.id/id/statistik/informasi-kurs/jisdor/default.aspx
+2026-06-10,Bank Indonesia,JISDOR USD/IDR,3 Juni 2026,17931.0,IDR per USD,"Rp17.931,00",https://www.bi.go.id/id/statistik/informasi-kurs/jisdor/default.aspx
+2026-06-10,Bank Indonesia,JISDOR USD/IDR,2 Juni 2026,17863.0,IDR per USD,"Rp17.863,00",https://www.bi.go.id/id/statistik/informasi-kurs/jisdor/default.aspx
+2026-06-10,Bank Indonesia,JISDOR USD/IDR,29 Mei 2026,17883.0,IDR per USD,"Rp17.883,00",https://www.bi.go.id/id/statistik/informasi-kurs/jisdor/default.aspx
+2026-06-10,Bank Indonesia,JISDOR USD/IDR,26 Mei 2026,17789.0,IDR per USD,"Rp17.789,00",https://www.bi.go.id/id/statistik/informasi-kurs/jisdor/default.aspx
+2026-06-10,Bank Indonesia,JISDOR USD/IDR,25 Mei 2026,17743.0,IDR per USD,"Rp17.743,00",https://www.bi.go.id/id/statistik/informasi-kurs/jisdor/default.aspx
+2026-06-10,Bank Indonesia,JISDOR USD/IDR,22 Mei 2026,17717.0,IDR per USD,"Rp17.717,00",https://www.bi.go.id/id/statistik/informasi-kurs/jisdor/default.aspx
+2026-06-10,Bank Indonesia,BI-Rate,9 Juni 2026,5.5,percent,5.50 %,https://www.bi.go.id/id/statistik/indikator/bi-rate.aspx
+2026-06-10,Bank Indonesia,BI-Rate,20 Mei 2026,5.25,percent,5.25 %,https://www.bi.go.id/id/statistik/indikator/bi-rate.aspx
+2026-06-10,Bank Indonesia,BI-Rate,22 April 2026,4.75,percent,4.75 %,https://www.bi.go.id/id/statistik/indikator/bi-rate.aspx
+2026-06-10,Bank Indonesia,BI-Rate,17 Maret 2026,4.75,percent,4.75 %,https://www.bi.go.id/id/statistik/indikator/bi-rate.aspx
+2026-06-10,Bank Indonesia,BI-Rate,19 Februari 2026,4.75,percent,4.75 %,https://www.bi.go.id/id/statistik/indikator/bi-rate.aspx
+2026-06-10,Bank Indonesia,BI-Rate,21 Januari 2026,4.75,percent,4.75 %,https://www.bi.go.id/id/statistik/indikator/bi-rate.aspx
+2026-06-10,Bank Indonesia,BI-Rate,17 Desember 2025,4.75,percent,4.75 %,https://www.bi.go.id/id/statistik/indikator/bi-rate.aspx
+2026-06-10,Bank Indonesia,BI-Rate,19 November 2025,4.75,percent,4.75 %,https://www.bi.go.id/id/statistik/indikator/bi-rate.aspx
+2026-06-10,Bank Indonesia,BI-Rate,22 Oktober 2025,4.75,percent,4.75 %,https://www.bi.go.id/id/statistik/indikator/bi-rate.aspx
+2026-06-10,Bank Indonesia,BI-Rate,17 September 2025,4.75,percent,4.75 %,https://www.bi.go.id/id/statistik/indikator/bi-rate.aspx

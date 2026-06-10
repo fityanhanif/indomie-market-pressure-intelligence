@@ -1,0 +1,2 @@
+period,revenue,cogs_ratio,gross_margin,operating_margin,net_margin,gross_margin_change_yoy,margin_risk_score,risk_level,method_note
+2025-12-31,74850923000000.0,0.6478277228458492,0.3521722771541508,0.212070223903585,0.1232439979397448,-0.018270294257843822,29.818389522709516,Low,Financial statement data from Yahoo Finance feed; not parsed directly from audited ICBP annual report.

@@ -1,0 +1,2 @@
+date,consumer_pain_score,pricing_power_score,macro_pressure_score,margin_risk_score,brand_resilience_score,competitor_pressure_score,final_market_pressure_score,final_verdict,business_action_label
+2026-06-10,23.260869565217387,92.6771402550091,33.54999039501885,29.818389522709516,79.0575750376178,20.0,26.42367886910005,Stable,maintain current strategy

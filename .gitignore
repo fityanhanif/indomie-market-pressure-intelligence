@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Local verification artifacts
+dashboard/.index-inline-check.js
+.byob/
+
+# Heavy binary regenerable outputs. CSV/JSON data is intentionally tracked for portfolio transparency.
+*.parquet
+*.duckdb
+*.sqlite
+*.db

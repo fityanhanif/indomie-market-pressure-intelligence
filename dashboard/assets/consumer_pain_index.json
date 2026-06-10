@@ -1,0 +1,102 @@
+{
+  "project": "Indomie Affordability Index",
+  "mart": "mart_consumer_pain_index",
+  "current": {
+    "date": "2026-06-10",
+    "platform": "Tokopedia",
+    "median_price_per_pack": 3708.3333333333335,
+    "price_index": 100.0,
+    "price_score": 35.4,
+    "social_records": 690,
+    "social_price_pain_count": 304,
+    "social_price_pain_ratio": 0.4406,
+    "social_score": 44.1,
+    "macro_pressure_index": 110.51,
+    "macro_score": 51.3,
+    "consumer_pain_index": 43.2,
+    "risk_level": "Medium",
+    "method_note": "CPI = 35% marketplace price threshold score + 35% social price-pain share + 30% macro/input-cost pressure score. Historical product prices are not backfilled."
+  },
+  "forecast": [
+    {
+      "month": "2026-07",
+      "forecast_type": "macro_led_risk_outlook",
+      "macro_pressure_index_forecast": 107.93,
+      "consumer_pain_index_forecast": 41.3,
+      "risk_level": "Medium",
+      "note": "Forecast uses 5-year macro/input-cost proxy trend; marketplace and social inputs are held constant until repeated snapshots are available."
+    },
+    {
+      "month": "2026-08",
+      "forecast_type": "macro_led_risk_outlook",
+      "macro_pressure_index_forecast": 108.99,
+      "consumer_pain_index_forecast": 42.1,
+      "risk_level": "Medium",
+      "note": "Forecast uses 5-year macro/input-cost proxy trend; marketplace and social inputs are held constant until repeated snapshots are available."
+    },
+    {
+      "month": "2026-09",
+      "forecast_type": "macro_led_risk_outlook",
+      "macro_pressure_index_forecast": 110.06,
+      "consumer_pain_index_forecast": 42.9,
+      "risk_level": "Medium",
+      "note": "Forecast uses 5-year macro/input-cost proxy trend; marketplace and social inputs are held constant until repeated snapshots are available."
+    }
+  ],
+  "latest_macro_proxy_records": [
+    {
+      "month": "2026-06",
+      "ticker": "CL=F",
+      "series_name": "WTI crude oil futures",
+      "role": "logistics_energy_proxy",
+      "source": "Yahoo Finance",
+      "unit": "USD/barrel",
+      "avg_close": 91.70875072479248,
+      "min_close": 88.19999694824219,
+      "max_close": 96.0199966430664,
+      "last_close": 88.6500015258789,
+      "trading_days": 8,
+      "mom_pct": 1.476649389325302,
+      "yoy_pct": 36.15420165083645,
+      "index_100_start": 120.66149455963016
+    },
+    {
+      "month": "2026-06",
+      "ticker": "IDR=X",
+      "series_name": "USD/IDR exchange rate",
+      "role": "macro_currency_pressure",
+      "source": "Yahoo Finance",
+      "unit": "IDR per USD",
+      "avg_close": 17958.5,
+      "min_close": 17817.0,
+      "max_close": 18190.30078125,
+      "last_close": 17950.0,
+      "trading_days": 8,
+      "mom_pct": 0.6165919282511201,
+      "yoy_pct": 10.6044734734118,
+      "index_100_start": 122.70064788195722
+    },
+    {
+      "month": "2026-06",
+      "ticker": "ZW=F",
+      "series_name": "Wheat futures",
+      "role": "input_cost_proxy",
+      "source": "Yahoo Finance",
+      "unit": "US cents/bushel",
+      "avg_close": 590.15625,
+      "min_close": 580.0,
+      "max_close": 608.75,
+      "last_close": 592.0,
+      "trading_days": 8,
+      "mom_pct": -3.030303030303028,
+      "yoy_pct": 11.96217494089835,
+      "index_100_start": 88.1608339538347
+    }
+  ],
+  "methodology": {
+    "price_score": "Rp3,000 per pack = low pressure; Rp5,000 per pack = psychological affordability threshold.",
+    "social_score": "Share of public/visible social rows labelled price_pain by lightweight keyword triage.",
+    "macro_score": "Average latest index_100_start across USD/IDR, wheat futures, and crude oil futures, scaled from 90-130 to 0-100.",
+    "forecast_caveat": "3-month outlook is macro-led. Direct Indomie marketplace price forecasting activates only after repeated real price snapshots are collected."
+  }
+}

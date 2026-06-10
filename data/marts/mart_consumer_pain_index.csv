@@ -1,0 +1,2 @@
+date,platform,median_price_per_pack,price_index,price_score,social_records,social_price_pain_count,social_price_pain_ratio,social_score,macro_pressure_index,macro_score,consumer_pain_index,risk_level,method_note
+2026-06-10,Tokopedia,3708.3333333333335,100.0,35.4,690,304,0.4406,44.1,110.51,51.3,43.2,Medium,CPI = 35% marketplace price threshold score + 35% social price-pain share + 30% macro/input-cost pressure score. Historical product prices are not backfilled.

@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Indomie Market Pressure & Business Strategy Intelligence dashboard." />
+  <title>Indomie Market Pressure Intelligence</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    :root{--paper:#f7f4ee;--ink:#171717;--muted:#6e695f;--line:#ded7c9;--card:#fffdf8;--soft:#eee8dc;--green:#2f6f5e;--amber:#a86f1f;--red:#8b3d2e;--blue:#315f7d;--radius:16px;--sans:"Aptos","Segoe UI",Arial,sans-serif}
+    *{box-sizing:border-box} body{margin:0;font-family:var(--sans);background:radial-gradient(circle at 82% 0,rgba(47,111,94,.16),transparent 28rem),linear-gradient(180deg,var(--paper),#fbfaf7);color:var(--ink);font-variant-numeric:tabular-nums} a{color:inherit}.wrap{max-width:1320px;margin:0 auto;padding:26px 22px 50px}.eyebrow{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--green);font-weight:800}.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:18px;align-items:stretch}.hero h1{font-size:clamp(34px,5vw,64px);line-height:.95;margin:12px 0}.lead{font-size:18px;line-height:1.55;color:var(--muted);max-width:820px}.card{background:rgba(255,253,248,.92);border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:0 18px 50px rgba(23,23,23,.06)}.verdict{display:flex;flex-direction:column;justify-content:space-between;background:linear-gradient(135deg,#17372f,#2f6f5e);color:white}.score{font-size:58px;font-weight:900;line-height:1}.pill{display:inline-flex;align-items:center;border-radius:999px;padding:7px 11px;background:var(--soft);color:var(--ink);font-size:12px;font-weight:800}.verdict .pill{background:rgba(255,255,255,.17);color:white}.tabs{position:sticky;top:0;z-index:10;margin:22px 0;padding:8px;background:rgba(247,244,238,.92);backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:999px;display:flex;gap:6px;overflow:auto}.tab{border:0;background:transparent;border-radius:999px;padding:10px 14px;font-weight:800;white-space:nowrap;cursor:pointer;color:var(--muted)}.tab.active{background:var(--ink);color:white}.sec{display:none}.sec.active{display:block}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.kpi h3{margin:0 0 8px;color:var(--muted);font-size:13px}.kpi .v{font-size:30px;font-weight:900}.kpi .s{margin-top:7px;color:var(--muted);font-size:13px}.chartBox{position:relative;height:360px;min-height:360px;width:100%;margin-top:8px}.chartBox.small{height:280px;min-height:280px}.chartBox canvas{width:100%!important;height:100%!important;display:block}.list{display:grid;gap:10px}.item{padding:12px;border:1px solid var(--line);border-radius:12px;background:#fff}.item b{display:block;margin-bottom:4px}.muted{color:var(--muted)}.tag{font-size:11px;padding:5px 8px;border-radius:999px;background:#e8f0ec;color:#234e43;font-weight:800}.warn{background:#f7ead2;color:#6b4517}.risk{background:#f2dfda;color:#6f2d23}.tablelike{display:grid;gap:8px}.row{display:grid;grid-template-columns:1.1fr repeat(4,.8fr) 1fr;gap:10px;align-items:center;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:#fff}.row.head{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:900;background:var(--soft)}footer{margin-top:30px;color:var(--muted);font-size:13px}@media(max-width:900px){.hero,.grid2,.grid3{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.row{grid-template-columns:1fr}.chart{height:280px}}@media(max-width:560px){.grid{grid-template-columns:1fr}.wrap{padding:18px 14px}}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <div class="card">
+        <div class="eyebrow">Business intelligence case study</div>
+        <h1>Indomie Market Pressure & Business Strategy Intelligence</h1>
+        <p class="lead">Dashboard ini menguji apakah Indomie masih punya pricing power di tengah consumer price pain, kompetitor mie instan, tekanan makro, dan risiko margin ICBP. Data harga historis Indomie 5 tahun tidak dipalsukan. Marketplace dipakai sebagai snapshot harga saat ini, sedangkan macro dan BPS dipakai sebagai proxy tekanan biaya.</p>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:16px">
+          <span class="pill">Tokopedia + Shopee</span><span class="pill">Social voice</span><span class="pill">Competitor benchmark</span><span class="pill">Macro 5Y proxy</span><span class="pill">ICBP financials</span>
+        </div>
+      </div>
+      <div class="card verdict">
+        <div><span class="pill">Final verdict</span><h2 id="verdictTitle">Loading</h2><p id="verdictAction">Loading data...</p></div>
+        <div><div class="score" id="finalScore">0</div><div class="muted" style="color:rgba(255,255,255,.75)">Market Pressure Score</div></div>
+      </div>
+    </section>
+
+    <nav class="tabs" id="tabs">
+      <button class="tab active" data-tab="exec">Executive Summary</button>
+      <button class="tab" data-tab="market">Marketplace</button>
+      <button class="tab" data-tab="competitor">Competitor</button>
+      <button class="tab" data-tab="social">Consumer Voice</button>
+      <button class="tab" data-tab="macro">Macro Pressure</button>
+      <button class="tab" data-tab="icbp">ICBP Health</button>
+      <button class="tab" data-tab="recs">Recommendations</button>
+    </nav>
+
+    <section class="sec active" data-tab="exec">
+      <div class="grid" id="kpis"></div>
+      <div class="grid3" style="margin-top:16px">
+        <div class="card"><h2>Key findings</h2><div class="list" id="findings"></div></div>
+        <div class="card"><h2>Business risks</h2><div class="list" id="risks"></div></div>
+        <div class="card"><h2>Data limitations</h2><div class="list" id="limitations"></div></div>
+      </div>
+    </section>
+
+    <section class="sec" data-tab="market">
+      <div class="grid2">
+        <div class="card"><h2>Tokopedia vs Shopee median price</h2><div class="chartBox"><canvas id="marketBar"></canvas></div></div>
+        <div class="card"><h2>Marketplace summary</h2><div class="tablelike" id="marketRows"></div></div>
+      </div>
+    </section>
+
+    <section class="sec" data-tab="competitor">
+      <div class="grid2">
+        <div class="card"><h2>Median price per pack by brand</h2><div class="chartBox"><canvas id="brandPrice"></canvas></div></div>
+        <div class="card"><h2>Pricing power quadrant</h2><div class="chartBox"><canvas id="brandQuadrant"></canvas></div></div>
+      </div>
+      <div class="card" style="margin-top:16px"><h2>Brand positioning table</h2><div class="tablelike" id="competitorRows"></div></div>
+    </section>
+
+    <section class="sec" data-tab="social">
+      <div class="grid2">
+        <div class="card"><h2>Social topic distribution</h2><div class="chartBox"><canvas id="topicChart"></canvas></div></div>
+        <div class="card"><h2>Consumer pain snapshot</h2><div class="grid" id="socialKpis"></div><p class="muted">Topic classification memakai rule-based Bahasa Indonesia. Ini sinyal discovery, bukan angka nasional.</p></div>
+      </div>
+    </section>
+
+    <section class="sec" data-tab="macro">
+      <div class="grid2">
+        <div class="card"><h2>Macro pressure score</h2><div class="chartBox small"><canvas id="macroGauge"></canvas></div></div>
+        <div class="card"><h2>Methodology note</h2><p class="lead">Rupiah, gandum, minyak, current BPS inflation proxy, dan BI Rate context dipakai sebagai pressure proxy. Grafik ini tidak membuktikan harga Indomie naik karena faktor tertentu.</p><div id="macroNote" class="item"></div></div>
+      </div>
+    </section>
+
+    <section class="sec" data-tab="icbp">
+      <div class="grid2">
+        <div class="card"><h2>ICBP margin snapshot</h2><div class="chartBox"><canvas id="marginChart"></canvas></div></div>
+        <div class="card"><h2>Margin risk interpretation</h2><div id="icbpSummary" class="list"></div></div>
+      </div>
+    </section>
+
+    <section class="sec" data-tab="recs">
+      <div class="grid3" id="recommendations"></div>
+    </section>
+
+    <footer>Generated from local ETL marts. Public data only. No fabricated 5-year Indomie price history.</footer>
+  </main>
+
+  <script>
+    const fmtRp = n => n == null ? 'n/a' : new Intl.NumberFormat('id-ID',{style:'currency',currency:'IDR',maximumFractionDigits:0}).format(Number(n));
+    const pct = n => n == null ? 'n/a' : (Number(n)*100).toFixed(1)+'%';
+    const num = n => n == null ? 'n/a' : Number(n).toLocaleString('id-ID',{maximumFractionDigits:1});
+    const compact = n => n == null ? 'n/a' : new Intl.NumberFormat('id-ID',{notation:'compact',maximumFractionDigits:1}).format(Number(n));
+    const CH = {};
+    let DATA = null;
+
+    function switchTab(tab){
+      document.querySelectorAll('.sec').forEach(function(s){s.classList.toggle('active',s.dataset.tab===tab)});
+      document.querySelectorAll('.tab').forEach(function(b){b.classList.toggle('active',b.dataset.tab===tab)});
+      renderChartsForTab(tab);
+      setTimeout(function(){Object.values(CH).forEach(function(c){if(c&&c.resize)c.resize();});},180);
+    }
+    document.getElementById('tabs').addEventListener('click', function(e){if(e.target.matches('.tab')) switchTab(e.target.dataset.tab)});
+
+    function kpi(title,value,sub=''){
+      return `<article class="card kpi"><h3>${title}</h3><div class="v">${value}</div><div class="s">${sub}</div></article>`;
+    }
+    function item(title,body,tag=''){
+      return `<div class="item">${tag?`<span class="tag">${tag}</span>`:''}<b>${title}</b><span class="muted">${body}</span></div>`;
+    }
+    function destroyChart(id){
+      if(CH[id]){CH[id].destroy(); delete CH[id];}
+    }
+    function chartBase(){
+      return {
+        responsive:true,
+        maintainAspectRatio:false,
+        animation:false,
+        plugins:{
+          legend:{display:false,labels:{boxWidth:10,usePointStyle:true}},
+          tooltip:{
+            backgroundColor:'#171717',
+            titleColor:'#fffdf8',
+            bodyColor:'#fffdf8',
+            padding:12,
+            displayColors:false
+          }
+        },
+        scales:{
+          x:{grid:{display:false},ticks:{color:'#6e695f',maxRotation:0,autoSkip:false}},
+          y:{beginAtZero:true,grid:{color:'rgba(110,105,95,.16)'},ticks:{color:'#6e695f'}}
+        }
+      };
+    }
+    function bar(id, labels, data, color, formatter){
+      destroyChart(id);
+      const opt = chartBase();
+      opt.scales.y.ticks.callback = function(v){return formatter ? formatter(v) : compact(v)};
+      opt.plugins.tooltip.callbacks = {label:function(ctx){return formatter ? formatter(ctx.raw) : num(ctx.raw)}};
+      CH[id]=new Chart(document.getElementById(id),{
+        type:'bar',
+        data:{labels:labels,datasets:[{data:data,backgroundColor:color,borderRadius:10,maxBarThickness:72}]},
+        options:opt
+      });
+    }
+    function horizontalBar(id, labels, data, color, formatter){
+      destroyChart(id);
+      const opt = chartBase();
+      opt.indexAxis='y';
+      opt.scales.x.ticks.callback = function(v){return formatter ? formatter(v) : compact(v)};
+      opt.scales.y.ticks.autoSkip = false;
+      opt.plugins.tooltip.callbacks = {label:function(ctx){return formatter ? formatter(ctx.raw) : num(ctx.raw)}};
+      CH[id]=new Chart(document.getElementById(id),{
+        type:'bar',
+        data:{labels:labels,datasets:[{data:data,backgroundColor:color,borderRadius:10,maxBarThickness:28}]},
+        options:opt
+      });
+    }
+    function scatter(id, rows){
+      destroyChart(id);
+      CH[id]=new Chart(document.getElementById(id),{
+        type:'scatter',
+        data:{
+          datasets:rows.map(function(r,i){
+            const color=['#2f6f5e','#a86f1f','#315f7d','#8b3d2e','#6e695f','#111'][i%6];
+            return {
+              label:r.brand,
+              data:[{x:Number(r.median_price_per_pack),y:Math.max(Number(r.total_sold_count),1)}],
+              backgroundColor:color,
+              borderColor:'#fffdf8',
+              borderWidth:2,
+              pointRadius:r.brand==='Indomie'?10:7,
+              pointHoverRadius:r.brand==='Indomie'?13:10
+            };
+          })
+        },
+        options:{
+          responsive:true,
+          maintainAspectRatio:false,
+          animation:false,
+          plugins:{
+            legend:{display:true,position:'bottom',labels:{boxWidth:9,usePointStyle:true}},
+            tooltip:{
+              backgroundColor:'#171717',titleColor:'#fffdf8',bodyColor:'#fffdf8',padding:12,
+              callbacks:{label:function(ctx){return `${ctx.dataset.label}: ${fmtRp(ctx.raw.x)} | sold proxy ${compact(ctx.raw.y)}`;}}
+            }
+          },
+          scales:{
+            x:{title:{display:true,text:'Median price per pack',color:'#6e695f'},grid:{color:'rgba(110,105,95,.16)'},ticks:{color:'#6e695f',callback:function(v){return fmtRp(v)}}},
+            y:{type:'logarithmic',title:{display:true,text:'Sold count proxy, log scale',color:'#6e695f'},grid:{color:'rgba(110,105,95,.16)'},ticks:{color:'#6e695f',callback:function(v){return compact(v)}}}
+          }
+        }
+      });
+    }
+    function renderChartsForTab(tab){
+      if(!DATA || typeof Chart === 'undefined') return;
+      const d=DATA, k=d.kpis, m=d.icbp_margin_risk[0] || {};
+      if(tab==='market'){
+        bar('marketBar',d.marketplace_benchmark.map(r=>r.platform),d.marketplace_benchmark.map(r=>Number(r.median_price_per_pack)),'#2f6f5e',fmtRp);
+      }
+      if(tab==='competitor'){
+        const rows=[...d.competitor_positioning].sort((a,b)=>Number(b.median_price_per_pack)-Number(a.median_price_per_pack));
+        horizontalBar('brandPrice',rows.map(r=>r.brand),rows.map(r=>Number(r.median_price_per_pack)),'#315f7d',fmtRp);
+        scatter('brandQuadrant',d.competitor_positioning);
+      }
+      if(tab==='social'){
+        const top=[...d.social_topics].sort((a,b)=>Number(b.records)-Number(a.records)).slice(0,10);
+        horizontalBar('topicChart',top.map(r=>r.topic_label.replaceAll('_',' ')),top.map(r=>Number(r.records)),'#a86f1f',compact);
+      }
+      if(tab==='macro'){
+        bar('macroGauge',['Macro pressure'],[Number(k.macro_pressure_score)],'#8b3d2e',function(v){return Number(v).toFixed(1)});
+      }
+      if(tab==='icbp'){
+        bar('marginChart',['COGS ratio','Gross margin','Operating margin','Net margin'],[m.cogs_ratio*100,m.gross_margin*100,m.operating_margin*100,m.net_margin*100],'#2f6f5e',function(v){return Number(v).toFixed(1)+'%'});
+      }
+    }
+
+    fetch('assets/market_pressure_intelligence.json').then(r=>r.json()).then(function(d){
+      DATA=d;
+      const k=d.kpis;
+      document.getElementById('verdictTitle').textContent=k.final_verdict;
+      document.getElementById('verdictAction').textContent=k.business_action_label;
+      document.getElementById('finalScore').textContent=num(k.final_market_pressure_score);
+      document.getElementById('kpis').innerHTML=[
+        kpi('Tokopedia median',fmtRp(k.tokopedia_median_price_per_pack),'Indomie price per pack'),
+        kpi('Shopee median',fmtRp(k.shopee_median_price_per_pack),'Indomie price per pack'),
+        kpi('Social price pain',pct(k.social_price_pain_rate),'consumer voice sample'),
+        kpi('Pricing power score',num(k.pricing_power_score),'0 to 100'),
+        kpi('Macro pressure score',num(k.macro_pressure_score),'proxy score'),
+        kpi('Margin risk score',num(k.margin_risk_score),'ICBP latest financial feed'),
+        kpi('Platform gap',fmtRp(k.platform_gap_rupiah),'Tokopedia minus Shopee'),
+        kpi('Final verdict',k.final_verdict,k.business_action_label),
+      ].join('');
+      document.getElementById('findings').innerHTML=[
+        item('Indomie online fair range',`Shopee median ${fmtRp(k.shopee_median_price_per_pack)} dan Tokopedia median ${fmtRp(k.tokopedia_median_price_per_pack)} per pack.`),
+        item('Competitor benchmark added',`${d.competitor_positioning.length} brand dibandingkan untuk membaca pricing power.`),
+        item('Consumer price pain exists',`${pct(k.social_price_pain_rate)} social sample berisi sinyal price pain.`),
+        item('Pricing power still strong',`Score ${num(k.pricing_power_score)} karena demand, rating, dan review proxy Indomie kuat.`),
+      ].join('');
+      document.getElementById('risks').innerHTML=[
+        item('Seller price perception', 'Seller marketplace bisa membuat brand terlihat mahal meski harga resmi belum tentu naik.', 'Risk'),
+        item('Competitor switching', 'Brand lebih murah dapat jadi alternatif jika price gap melebar.', 'Risk'),
+        item('Margin pressure', 'COGS ratio dan gross margin perlu dipantau saat macro pressure naik.', 'Risk'),
+      ].join('');
+      document.getElementById('limitations').innerHTML=d.limitations.map((x,i)=>item('Limitation '+(i+1),x)).join('');
+      document.getElementById('marketRows').innerHTML='<div class="row head"><span>Platform</span><span>Median</span><span>P25</span><span>P75</span><span>Rows</span><span>Sold proxy</span></div>'+d.marketplace_benchmark.map(r=>`<div class="row"><b>${r.platform}</b><span>${fmtRp(r.median_price_per_pack)}</span><span>${fmtRp(r.p25_price_per_pack)}</span><span>${fmtRp(r.p75_price_per_pack)}</span><span>${r.usable_product_count}</span><span>${num(r.total_sold_count)}</span></div>`).join('');
+      document.getElementById('competitorRows').innerHTML='<div class="row head"><span>Brand</span><span>Median</span><span>Gap</span><span>Sold</span><span>Rating</span><span>Quadrant</span></div>'+d.competitor_positioning.map(r=>`<div class="row"><b>${r.brand}</b><span>${fmtRp(r.median_price_per_pack)}</span><span>${fmtRp(r.price_gap_vs_indomie)}</span><span>${num(r.total_sold_count)}</span><span>${num(r.avg_rating)}</span><span>${r.pricing_power_quadrant}</span></div>`).join('');
+      const sp=d.social_price_pain[0];
+      document.getElementById('socialKpis').innerHTML=[kpi('Records',num(sp.total_social_records),'social sample'),kpi('Price pain',num(sp.price_pain_records),pct(sp.price_pain_rate)),kpi('Promo seeking',pct(sp.promo_hunting_share),'topic share'),kpi('Competitor compare',pct(sp.competitor_comparison_share),'topic share')].join('');
+      document.getElementById('macroNote').textContent=d.macro_pressure[0]?.method_note || 'No macro note';
+      const m=d.icbp_margin_risk[0] || {};
+      document.getElementById('icbpSummary').innerHTML=[item('Latest period',m.period||'n/a','ICBP'),item('COGS ratio',pct(m.cogs_ratio),'cost pressure'),item('Gross margin',pct(m.gross_margin),'business health'),item('Margin risk score',num(m.margin_risk_score),m.risk_level||'')].join('');
+      document.getElementById('recommendations').innerHTML=d.recommendations.map((r,i)=>`<div class="card"><span class="pill">Recommendation ${i+1}</span><h2>${r.title}</h2><p class="muted">${r.detail}</p></div>`).join('');
+    }).catch(function(err){document.body.insertAdjacentHTML('afterbegin',`<pre>${err}</pre>`)});
+  </script>
+</body>
+</html>

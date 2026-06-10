@@ -1,0 +1,6 @@
+month,indicator,index_100_start,pressure_score,weight
+2026-06,USD/IDR exchange rate,122.70064788195722,46.7152112599389,0.3
+2026-06,Wheat futures,88.1608339538347,0.0,0.25
+2026-06,WTI crude oil futures,120.66149455963016,43.80213508518594,0.2
+2026-06,BPS inflation current proxy,,38.5,0.15
+2026-06,BI Rate context,,50.0,0.1

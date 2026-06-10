@@ -1,0 +1,13 @@
+topic_group,topic_label,records,share
+Availability,availability_stock,9,0.013043478260869565
+Brand Loyalty,brand_love,5,0.007246376811594203
+Brand Loyalty,taste_loyalty,34,0.04927536231884058
+Competitor Comparison,brand_switching_signal,1,0.0014492753623188406
+Competitor Comparison,competitor_comparison,18,0.02608695652173913
+Neutral,neutral_mention,311,0.45072463768115945
+Price Pain,harga_naik,13,0.01884057971014493
+Price Pain,mahal,97,0.14057971014492754
+Price Pain,nostalgia_harga_murah,21,0.030434782608695653
+Price Pain,price_complaint,83,0.12028985507246377
+Price Pain,shrinkflation_porsi_kecil,74,0.1072463768115942
+Promo/Value Seeking,promo_hunting,24,0.034782608695652174

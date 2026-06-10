@@ -1,0 +1,43 @@
+scrape_date,platform,method,query,status,rows_returned,notes
+2026-06-10,TikTok,ddgs_public_search,site:tiktok.com indomie mahal,ok,8,Public search-result snippets; not full platform timeline/comment scraping.
+2026-06-10,TikTok,ddgs_public_search,site:tiktok.com harga indomie naik,ok,8,Public search-result snippets; not full platform timeline/comment scraping.
+2026-06-10,TikTok,ddgs_public_search,site:tiktok.com indomie harga naik,ok,8,Public search-result snippets; not full platform timeline/comment scraping.
+2026-06-10,TikTok,ddgs_public_search,site:tiktok.com mie instan mahal indomie,ok,8,Public search-result snippets; not full platform timeline/comment scraping.
+2026-06-10,TikTok,ddgs_public_search,site:tiktok.com indomie shrinkflation,ok,8,Public search-result snippets; not full platform timeline/comment scraping.
+2026-06-10,TikTok,ddgs_public_search,site:tiktok.com indomie rupiah gandum mahal,ok,8,Public search-result snippets; not full platform timeline/comment scraping.
+2026-06-10,X/Twitter,ddgs_public_search,site:x.com indomie mahal,ok,8,Public search-result snippets; not full platform timeline/comment scraping.
+2026-06-10,X/Twitter,ddgs_public_search,site:x.com harga indomie naik,ok,8,Public search-result snippets; not full platform timeline/comment scraping.
+2026-06-10,X/Twitter,ddgs_public_search,site:x.com indomie harga naik,ok,8,Public search-result snippets; not full platform timeline/comment scraping.
+2026-06-10,X/Twitter,ddgs_public_search,site:x.com mie instan mahal indomie,ok,2,Public search-result snippets; not full platform timeline/comment scraping.
+2026-06-10,X/Twitter,ddgs_public_search,site:x.com indomie shrinkflation,ok,1,Public search-result snippets; not full platform timeline/comment scraping.
+2026-06-10,X/Twitter,ddgs_public_search,site:x.com indomie rupiah gandum mahal,error,0,DDGSException: ConnectError: ConnectError('[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1081)')
+2026-06-10,X/Twitter,ddgs_public_search,site:twitter.com indomie mahal,ok,8,Public search-result snippets; not full platform timeline/comment scraping.
+2026-06-10,X/Twitter,ddgs_public_search,site:twitter.com harga indomie naik,ok,8,Public search-result snippets; not full platform timeline/comment scraping.
+2026-06-10,X/Twitter,ddgs_public_search,site:twitter.com indomie harga naik,ok,8,Public search-result snippets; not full platform timeline/comment scraping.
+2026-06-10,X/Twitter,ddgs_public_search,site:twitter.com mie instan mahal indomie,ok,8,Public search-result snippets; not full platform timeline/comment scraping.
+2026-06-10,X/Twitter,ddgs_public_search,site:twitter.com indomie shrinkflation,ok,6,Public search-result snippets; not full platform timeline/comment scraping.
+2026-06-10,X/Twitter,ddgs_public_search,site:twitter.com indomie rupiah gandum mahal,ok,8,Public search-result snippets; not full platform timeline/comment scraping.
+2026-06-10,Instagram,ddgs_public_search,site:instagram.com indomie mahal,ok,8,Public search-result snippets; not full platform timeline/comment scraping.
+2026-06-10,Instagram,ddgs_public_search,site:instagram.com harga indomie naik,ok,8,Public search-result snippets; not full platform timeline/comment scraping.
+2026-06-10,Instagram,ddgs_public_search,site:instagram.com indomie harga naik,ok,8,Public search-result snippets; not full platform timeline/comment scraping.
+2026-06-10,Instagram,ddgs_public_search,site:instagram.com mie instan mahal indomie,ok,8,Public search-result snippets; not full platform timeline/comment scraping.
+2026-06-10,Instagram,ddgs_public_search,site:instagram.com indomie shrinkflation,ok,8,Public search-result snippets; not full platform timeline/comment scraping.
+2026-06-10,Instagram,ddgs_public_search,site:instagram.com indomie rupiah gandum mahal,ok,6,Public search-result snippets; not full platform timeline/comment scraping.
+2026-06-10,Threads,ddgs_public_search,site:threads.net indomie mahal,error,0,DDGSException: ConnectError: ConnectError('[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1081)')
+2026-06-10,Threads,ddgs_public_search,site:threads.net harga indomie naik,error,0,DDGSException: ConnectError: ConnectError('[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1081)')
+2026-06-10,Threads,ddgs_public_search,site:threads.net indomie harga naik,error,0,DDGSException: ConnectError: ConnectError('[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1081)')
+2026-06-10,Threads,ddgs_public_search,site:threads.net mie instan mahal indomie,ok,2,Public search-result snippets; not full platform timeline/comment scraping.
+2026-06-10,Threads,ddgs_public_search,site:threads.net indomie shrinkflation,error,0,DDGSException: ConnectError: ConnectError('[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1081)')
+2026-06-10,Threads,ddgs_public_search,site:threads.net indomie rupiah gandum mahal,error,0,DDGSException: ConnectError: ConnectError('[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1081)')
+2026-06-10,Facebook,ddgs_public_search,site:facebook.com indomie mahal,ok,8,Public search-result snippets; not full platform timeline/comment scraping.
+2026-06-10,Facebook,ddgs_public_search,site:facebook.com harga indomie naik,ok,6,Public search-result snippets; not full platform timeline/comment scraping.
+2026-06-10,Facebook,ddgs_public_search,site:facebook.com indomie harga naik,ok,6,Public search-result snippets; not full platform timeline/comment scraping.
+2026-06-10,Facebook,ddgs_public_search,site:facebook.com mie instan mahal indomie,ok,6,Public search-result snippets; not full platform timeline/comment scraping.
+2026-06-10,Facebook,ddgs_public_search,site:facebook.com indomie shrinkflation,ok,8,Public search-result snippets; not full platform timeline/comment scraping.
+2026-06-10,Facebook,ddgs_public_search,site:facebook.com indomie rupiah gandum mahal,ok,8,Public search-result snippets; not full platform timeline/comment scraping.
+2026-06-10,Facebook,ddgs_public_search,site:m.facebook.com indomie mahal,ok,7,Public search-result snippets; not full platform timeline/comment scraping.
+2026-06-10,Facebook,ddgs_public_search,site:m.facebook.com harga indomie naik,ok,7,Public search-result snippets; not full platform timeline/comment scraping.
+2026-06-10,Facebook,ddgs_public_search,site:m.facebook.com indomie harga naik,error,0,DDGSException: ConnectError: ConnectError('[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1081)')
+2026-06-10,Facebook,ddgs_public_search,site:m.facebook.com mie instan mahal indomie,ok,7,Public search-result snippets; not full platform timeline/comment scraping.
+2026-06-10,Facebook,ddgs_public_search,site:m.facebook.com indomie shrinkflation,ok,7,Public search-result snippets; not full platform timeline/comment scraping.
+2026-06-10,Facebook,ddgs_public_search,site:m.facebook.com indomie rupiah gandum mahal,error,0,DDGSException: ConnectError: ConnectError('[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1081)')

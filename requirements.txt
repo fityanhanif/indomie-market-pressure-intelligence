@@ -1,0 +1,16 @@
+pandas
+numpy
+requests
+beautifulsoup4
+lxml
+html5lib
+pyarrow
+duckdb
+sqlalchemy
+matplotlib
+seaborn
+scikit-learn
+Sastrawi
+tokopaedi
+yt-dlp
+ddgs

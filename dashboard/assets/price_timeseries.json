@@ -1,0 +1,21 @@
+{
+  "project": "Indomie Affordability Index",
+  "mart": "mart_price_snapshot_history",
+  "records": [
+    {
+      "date": "2026-06-10",
+      "platform": "Tokopedia",
+      "median_price_per_pack": 3708.3333333333335,
+      "min_price_per_pack": 1705.0,
+      "max_price_per_pack": 9916.725,
+      "product_count": 723,
+      "median_sold_count": 128.0,
+      "unique_sellers": 266,
+      "unique_cities": 67,
+      "p25_price_per_pack": 3295.5,
+      "p75_price_per_pack": 4300.0,
+      "price_index": 100.0
+    }
+  ],
+  "notes": "Real snapshot history. Trend length grows when the pipeline is run repeatedly; no synthetic historical prices are inserted."
+}

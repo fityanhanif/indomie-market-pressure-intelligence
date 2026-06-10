@@ -1,0 +1,7 @@
+source,status,rows,output,notes
+Shopee,blocked,0,data\raw\shopee\shopee_probe_20260610.csv,Programmatic API probe returned anti-bot/login response; no product rows used.
+YouTube,ok,297,data\raw\social\youtube_mentions_20260610.csv,"Expanded yt-dlp sample: 8 queries, up to 12 videos with 40 comments each."
+Indomie official website,ok,13,data\raw\brand\indomie_official_products_20260610.csv,Product names/descriptions captured from indomie.com/products via browser extraction because direct requests are rejected.
+BPS,ok,3,data\raw\bps\bps_inflation_release_20260610.csv,Inflation metrics from BPS public release page/search snippet; PDF download endpoint blocked server-side during run.
+Bank Indonesia,ok,20,data\raw\bi\bi_reference_rates_20260610.csv,BI tables captured through browser table extraction; direct requests were reset by remote host.
+IDX/ICBP proxy,ok,38,data\raw\idx\icbp_yfinance_20260610.csv,ICBP.JK market data and income-statement metrics pulled with yfinance. Use IDX filings later for audited source replacement.

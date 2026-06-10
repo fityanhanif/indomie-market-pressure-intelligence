@@ -1,0 +1,2 @@
+date,platform,raw_product_count,usable_product_count,median_price_per_pack,min_price_per_pack,max_price_per_pack,p25_price_per_pack,p75_price_per_pack,median_sold_count,total_sold_count,unique_locations,avg_rating
+2026-06-10,Shopee,60,36,3500.0,1587.5,7000.0,3225.0,3698.1875,146.5,79029,18,4.818888888888889

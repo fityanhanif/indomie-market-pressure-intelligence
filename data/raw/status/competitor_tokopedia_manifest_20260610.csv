@@ -1,0 +1,17 @@
+scrape_date,source,brand,query,status,rows_returned,notes
+2026-06-10,Tokopedia,Mie Sedaap,mie sedaap goreng,ok,40,max_result=30
+2026-06-10,Tokopedia,Mie Sedaap,mie sedaap goreng isi 5,ok,47,max_result=30
+2026-06-10,Tokopedia,Mie Sedaap,mie sedaap goreng isi 40,ok,39,max_result=30
+2026-06-10,Tokopedia,Sarimi,sarimi goreng,ok,38,max_result=30
+2026-06-10,Tokopedia,Sarimi,sarimi isi 2 goreng,ok,42,max_result=30
+2026-06-10,Tokopedia,Sarimi,sarimi goreng isi 40,ok,49,max_result=30
+2026-06-10,Tokopedia,Supermi,supermi goreng,ok,45,max_result=30
+2026-06-10,Tokopedia,Supermi,supermi mie goreng,ok,30,max_result=30
+2026-06-10,Tokopedia,Supermi,supermi goreng isi 40,ok,30,max_result=30
+2026-06-10,Tokopedia,Gaga,gaga mie goreng,ok,40,max_result=30
+2026-06-10,Tokopedia,Gaga,gaga 100 mie goreng,ok,39,max_result=30
+2026-06-10,Tokopedia,Gaga,mie gaga goreng,ok,36,max_result=30
+2026-06-10,Tokopedia,Lemonilo,lemonilo mie goreng,ok,32,max_result=30
+2026-06-10,Tokopedia,Lemonilo,lemonilo goreng isi 5,ok,37,max_result=30
+2026-06-10,Tokopedia,Lemonilo,lemonilo mie goreng dus,ok,32,max_result=30
+2026-06-10,Tokopedia,ALL,DEDUPLICATION,ok,576,raw_before_dedupe=576; duplicates_removed=0

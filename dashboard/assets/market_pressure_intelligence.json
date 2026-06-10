@@ -1,0 +1,277 @@
+{
+  "project_name": "Indomie Market Pressure & Business Strategy Intelligence",
+  "generated_from": "real marketplace/social/macro/financial public data only; no fabricated historical Indomie prices",
+  "kpis": {
+    "tokopedia_median_price_per_pack": 3700.0,
+    "shopee_median_price_per_pack": 3500.0,
+    "platform_gap_rupiah": 200.0,
+    "social_price_pain_rate": 0.4405797101449275,
+    "competitor_price_gap_cheapest_vs_indomie": -1010.416666666667,
+    "pricing_power_score": 92.6771402550091,
+    "macro_pressure_score": 33.54999039501885,
+    "margin_risk_score": 29.818389522709516,
+    "final_market_pressure_score": 26.42367886910005,
+    "final_verdict": "Stable",
+    "business_action_label": "maintain current strategy"
+  },
+  "marketplace_benchmark": [
+    {
+      "date": "2026-06-10",
+      "platform": "Shopee",
+      "median_price_per_pack": 3500.0,
+      "min_price_per_pack": 1587.5,
+      "max_price_per_pack": 7000.0,
+      "p25_price_per_pack": 3225.0,
+      "p75_price_per_pack": 3698.1875,
+      "usable_product_count": 36,
+      "median_sold_count": 146.5,
+      "total_sold_count": 79029,
+      "avg_rating": 4.818888888888889,
+      "unique_seller_cities": 18
+    },
+    {
+      "date": "2026-06-10",
+      "platform": "Tokopedia",
+      "median_price_per_pack": 3700.0,
+      "min_price_per_pack": 1705.0,
+      "max_price_per_pack": 7950.0,
+      "p25_price_per_pack": 3294.0625,
+      "p75_price_per_pack": 4300.0,
+      "usable_product_count": 718,
+      "median_sold_count": 141.0,
+      "total_sold_count": 1916118,
+      "avg_rating": 4.923976608187134,
+      "unique_seller_cities": 67
+    }
+  ],
+  "competitor_positioning": [
+    {
+      "brand": "Gaga",
+      "product_count": 95,
+      "median_price_per_pack": 3500.0,
+      "total_sold_count": 90629,
+      "median_sold_count": 47.0,
+      "avg_rating": 4.862903225806452,
+      "total_review_count": 0.0,
+      "price_gap_vs_indomie": -200.0,
+      "price_gap_pct_vs_indomie": -0.05405405405405406,
+      "sold_share_proxy": 0.03671074867583845,
+      "pricing_power_quadrant": "Weak Position"
+    },
+    {
+      "brand": "Indomie",
+      "product_count": 754,
+      "median_price_per_pack": 3700.0,
+      "total_sold_count": 1995147,
+      "median_sold_count": 141.0,
+      "avg_rating": 4.917085610200364,
+      "total_review_count": 16352.0,
+      "price_gap_vs_indomie": 0.0,
+      "price_gap_pct_vs_indomie": 0.0,
+      "sold_share_proxy": 0.8081667025825403,
+      "pricing_power_quadrant": "Pricing Power"
+    },
+    {
+      "brand": "Lemonilo",
+      "product_count": 79,
+      "median_price_per_pack": 6900.0,
+      "total_sold_count": 121756,
+      "median_sold_count": 55.0,
+      "avg_rating": 4.908333333333333,
+      "total_review_count": 0.0,
+      "price_gap_vs_indomie": 3200.0,
+      "price_gap_pct_vs_indomie": 0.8648648648648649,
+      "sold_share_proxy": 0.04931924566943678,
+      "pricing_power_quadrant": "Pricing Power"
+    },
+    {
+      "brand": "Mie Sedaap",
+      "product_count": 118,
+      "median_price_per_pack": 3586.15,
+      "total_sold_count": 245354,
+      "median_sold_count": 75.0,
+      "avg_rating": 4.741975308641976,
+      "total_review_count": 0.0,
+      "price_gap_vs_indomie": -113.84999999999991,
+      "price_gap_pct_vs_indomie": -0.030770270270270246,
+      "sold_share_proxy": 0.0993846233613045,
+      "pricing_power_quadrant": "Pricing Power"
+    },
+    {
+      "brand": "Sarimi",
+      "product_count": 76,
+      "median_price_per_pack": 2689.583333333333,
+      "total_sold_count": 7560,
+      "median_sold_count": 26.0,
+      "avg_rating": 4.781481481481482,
+      "total_review_count": 0.0,
+      "price_gap_vs_indomie": -1010.416666666667,
+      "price_gap_pct_vs_indomie": -0.27308558558558566,
+      "sold_share_proxy": 0.0030623008086742504,
+      "pricing_power_quadrant": "Weak Position"
+    },
+    {
+      "brand": "Supermi",
+      "product_count": 45,
+      "median_price_per_pack": 3300.0,
+      "total_sold_count": 8286,
+      "median_sold_count": 14.0,
+      "avg_rating": 4.942424242424242,
+      "total_review_count": 0.0,
+      "price_gap_vs_indomie": -400.0,
+      "price_gap_pct_vs_indomie": -0.10810810810810811,
+      "sold_share_proxy": 0.0033563789022056667,
+      "pricing_power_quadrant": "Weak Position"
+    }
+  ],
+  "social_price_pain": [
+    {
+      "collection_date": "2026-06-10",
+      "total_social_records": 690,
+      "price_pain_records": 304,
+      "price_pain_rate": 0.4405797101449275,
+      "promo_hunting_share": 0.0347826086956521,
+      "competitor_comparison_share": 0.0260869565217391,
+      "brand_switching_signal_share": 0.0014492753623188,
+      "positive_loyalty_share": 0.0565217391304347
+    }
+  ],
+  "social_topics": [
+    {
+      "topic_group": "Neutral",
+      "topic_label": "neutral_mention",
+      "records": 311,
+      "share": 0.4507246376811594
+    },
+    {
+      "topic_group": "Price Pain",
+      "topic_label": "mahal",
+      "records": 97,
+      "share": 0.1405797101449275
+    },
+    {
+      "topic_group": "Price Pain",
+      "topic_label": "price_complaint",
+      "records": 83,
+      "share": 0.1202898550724637
+    },
+    {
+      "topic_group": "Price Pain",
+      "topic_label": "shrinkflation_porsi_kecil",
+      "records": 74,
+      "share": 0.1072463768115942
+    },
+    {
+      "topic_group": "Brand Loyalty",
+      "topic_label": "taste_loyalty",
+      "records": 34,
+      "share": 0.0492753623188405
+    },
+    {
+      "topic_group": "Promo/Value Seeking",
+      "topic_label": "promo_hunting",
+      "records": 24,
+      "share": 0.0347826086956521
+    },
+    {
+      "topic_group": "Price Pain",
+      "topic_label": "nostalgia_harga_murah",
+      "records": 21,
+      "share": 0.0304347826086956
+    },
+    {
+      "topic_group": "Competitor Comparison",
+      "topic_label": "competitor_comparison",
+      "records": 18,
+      "share": 0.0260869565217391
+    },
+    {
+      "topic_group": "Price Pain",
+      "topic_label": "harga_naik",
+      "records": 13,
+      "share": 0.0188405797101449
+    },
+    {
+      "topic_group": "Availability",
+      "topic_label": "availability_stock",
+      "records": 9,
+      "share": 0.0130434782608695
+    },
+    {
+      "topic_group": "Brand Loyalty",
+      "topic_label": "brand_love",
+      "records": 5,
+      "share": 0.0072463768115942
+    },
+    {
+      "topic_group": "Competitor Comparison",
+      "topic_label": "brand_switching_signal",
+      "records": 1,
+      "share": 0.0014492753623188
+    }
+  ],
+  "macro_pressure": [
+    {
+      "month": "2026-06",
+      "macro_pressure_score": 33.54999039501885,
+      "method_note": "Weighted proxy from USD/IDR, wheat, oil, current BPS inflation proxy, and neutral BI Rate context. Not direct Indomie price causality."
+    }
+  ],
+  "icbp_margin_risk": [
+    {
+      "period": "2025-12-31",
+      "revenue": 74850923000000.0,
+      "cogs_ratio": 0.6478277228458492,
+      "gross_margin": 0.3521722771541508,
+      "operating_margin": 0.212070223903585,
+      "net_margin": 0.1232439979397448,
+      "gross_margin_change_yoy": -0.018270294257843822,
+      "margin_risk_score": 29.818389522709516,
+      "risk_level": "Low",
+      "method_note": "Financial statement data from Yahoo Finance feed; not parsed directly from audited ICBP annual report."
+    }
+  ],
+  "final_score": [
+    {
+      "date": "2026-06-10",
+      "consumer_pain_score": 23.260869565217387,
+      "pricing_power_score": 92.6771402550091,
+      "macro_pressure_score": 33.54999039501885,
+      "margin_risk_score": 29.818389522709516,
+      "brand_resilience_score": 79.0575750376178,
+      "competitor_pressure_score": 20.0,
+      "final_market_pressure_score": 26.42367886910005,
+      "final_verdict": "Stable",
+      "business_action_label": "maintain current strategy"
+    }
+  ],
+  "recommendations": [
+    {
+      "title": "Protect core SKU price anchor",
+      "detail": "Jaga Indomie Goreng Original sebagai anchor affordability; hindari kenaikan broad saat social pain tinggi."
+    },
+    {
+      "title": "Use bundle/multipack for value perception",
+      "detail": "Dorong bundle yang menurunkan price per pack tanpa merusak positioning harga satuan."
+    },
+    {
+      "title": "Monitor competitor price gap",
+      "detail": "Pantau Mie Sedaap/Sarimi/Supermi/Gaga/Lemonilo sebagai batas pricing power dan switching risk."
+    },
+    {
+      "title": "Platform-specific promo",
+      "detail": "Gunakan promo lebih taktis pada platform/seller city dengan median price lebih tinggi."
+    },
+    {
+      "title": "Margin protection",
+      "detail": "Gunakan procurement dan supply-chain efficiency sebelum broad price increase ketika margin risk naik."
+    }
+  ],
+  "limitations": [
+    "Marketplace data adalah snapshot publik, bukan transaksi resmi.",
+    "Harga Indomie historis 5 tahun langsung belum tersedia dan tidak dibackfill palsu.",
+    "Social snippets bukan representasi populasi nasional.",
+    "BPS/current macro proxy bukan bukti kausal langsung terhadap harga Indomie.",
+    "ICBP financial feed dari Yahoo Finance perlu divalidasi lagi dengan annual report audited untuk final investor-grade analysis."
+  ]
+}

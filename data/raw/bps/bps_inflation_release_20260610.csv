@@ -1,0 +1,4 @@
+scrape_date,source,indicator,period,value,unit,source_url
+2026-06-10,BPS,Inflasi y-on-y,Mei 2026,3.08,percent,https://www.bps.go.id/id/pressrelease/2026/06/02/2579/inflasi-year-on-year--y-on-y--pada-mei-2026-sebesar-3-08-persen-.html
+2026-06-10,BPS,Inflasi m-to-m,Mei 2026,0.28,percent,https://www.bps.go.id/id/pressrelease/2026/06/02/2579/inflasi-year-on-year--y-on-y--pada-mei-2026-sebesar-3-08-persen-.html
+2026-06-10,BPS,Inflasi y-to-d,Mei 2026,1.35,percent,https://www.bps.go.id/id/pressrelease/2026/06/02/2579/inflasi-year-on-year--y-on-y--pada-mei-2026-sebesar-3-08-persen-.html
