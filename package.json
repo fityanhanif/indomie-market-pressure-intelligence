@@ -1,0 +1,9 @@
+{
+  "name": "indomie-market-pressure-intelligence",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build_static_site.mjs"
+  },
+  "devDependencies": {}
+}

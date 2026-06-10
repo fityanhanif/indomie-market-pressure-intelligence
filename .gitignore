@@ -10,9 +10,11 @@ venv/
 Thumbs.db
 .vscode/
 
-# Local verification artifacts
+# Local verification and deployment artifacts
 dashboard/.index-inline-check.js
 .byob/
+.vercel/
+dist/
 
 # Heavy binary regenerable outputs. CSV/JSON data is intentionally tracked for portfolio transparency.
 *.parquet
