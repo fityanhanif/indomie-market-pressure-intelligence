@@ -5,7 +5,7 @@ A portfolio data project that analyzes whether Indomie still has pricing power w
 ## What this project answers
 
 - What is the current fair online price range for Indomie Goreng per pack?
-- Is Tokopedia or Shopee cheaper in the current snapshot?
+- Is Tokopedia or Shopee cheaper in the current snapshot per 10 June 2026?
 - How large is social price pain around Indomie and instant noodles?
 - Is Indomie more expensive than competitors, and is the premium supported by demand signals?
 - Do macro variables create cost-pressure context for instant noodles?
@@ -28,7 +28,7 @@ A portfolio data project that analyzes whether Indomie still has pricing power w
 - Shopee median Indomie price per pack: Rp3,500.
 - Tokopedia median Indomie price per pack: Rp3,700.
 - Social price pain rate: 44.06% in the collected sample.
-- Final Market Pressure Score: generated in `data/marts/mart_final_market_pressure_score.csv`.
+- Final Market Pressure Score: 26.4% (0-100 pressure index, lower = more stable), generated in `data/marts/mart_final_market_pressure_score.csv`.
 - Dashboard asset: `dashboard/assets/market_pressure_intelligence.json`.
 
 ## Pipeline
@@ -74,7 +74,7 @@ The dashboard has 7 tabs:
 
 ## Limitations
 
-- Marketplace data is a public snapshot, not official Tokopedia or Shopee transaction data.
+- Marketplace data is a public snapshot per 10 June 2026, not official Tokopedia or Shopee transaction data.
 - Current marketplace price history has only one snapshot date, so it cannot be used as a 5-year Indomie price trend.
 - Historical Indomie price data for 5 years was not found publicly and is not fabricated.
 - BPS and macro variables are pressure proxies, not direct proof of Indomie price causality.

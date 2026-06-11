@@ -488,7 +488,7 @@ def build_dashboard_asset(benchmark, competitor, social, macro, margin, final):
             {"title": "Margin protection", "detail": "Gunakan procurement dan supply-chain efficiency sebelum broad price increase ketika margin risk naik."},
         ],
         "limitations": [
-            "Marketplace data adalah snapshot publik, bukan transaksi resmi.",
+            "Marketplace data adalah snapshot publik per 10 Juni 2026, bukan transaksi resmi.",
             "Harga Indomie historis 5 tahun langsung belum tersedia dan tidak dibackfill palsu.",
             "Social snippets bukan representasi populasi nasional.",
             "BPS/current macro proxy bukan bukti kausal langsung terhadap harga Indomie.",

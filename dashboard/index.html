@@ -17,14 +17,14 @@
       <div class="card">
         <div class="eyebrow">Business intelligence case study</div>
         <h1>Indomie Market Pressure & Business Strategy Intelligence</h1>
-        <p class="lead">Dashboard ini menguji apakah Indomie masih punya pricing power di tengah consumer price pain, kompetitor mie instan, tekanan makro, dan risiko margin ICBP. Data harga historis Indomie 5 tahun tidak dipalsukan. Marketplace dipakai sebagai snapshot harga saat ini, sedangkan macro dan BPS dipakai sebagai proxy tekanan biaya.</p>
+        <p class="lead">Dashboard ini menguji apakah Indomie masih punya pricing power di tengah consumer price pain, kompetitor mie instan, tekanan makro, dan risiko margin ICBP. Data harga historis Indomie 5 tahun tidak dipalsukan. Marketplace dipakai sebagai snapshot harga saat ini per 10 Juni 2026, sedangkan macro dan BPS dipakai sebagai proxy tekanan biaya.</p>
         <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:16px">
           <span class="pill">Tokopedia + Shopee</span><span class="pill">Social voice</span><span class="pill">Competitor benchmark</span><span class="pill">Macro 5Y proxy</span><span class="pill">ICBP financials</span>
         </div>
       </div>
       <div class="card verdict">
         <div><span class="pill">Final verdict</span><h2 id="verdictTitle">Loading</h2><p id="verdictAction">Loading data...</p></div>
-        <div><div class="score" id="finalScore">0</div><div class="muted" style="color:rgba(255,255,255,.75)">Market Pressure Score</div></div>
+        <div><div class="score" id="finalScore">0%</div><div class="muted" style="color:rgba(255,255,255,.75)">Market Pressure Score (%)</div></div>
       </div>
     </section>
 
@@ -50,7 +50,7 @@
     <section class="sec" data-tab="market">
       <div class="grid2">
         <div class="card"><h2>Tokopedia vs Shopee median price</h2><div class="chartBox"><canvas id="marketBar"></canvas></div></div>
-        <div class="card"><h2>Marketplace summary</h2><div class="tablelike" id="marketRows"></div></div>
+        <div class="card"><h2>Marketplace summary</h2><p class="muted">Snapshot harga saat ini per 10 Juni 2026.</p><div class="tablelike" id="marketRows"></div></div>
       </div>
     </section>
 
@@ -224,14 +224,14 @@
       const k=d.kpis;
       document.getElementById('verdictTitle').textContent=k.final_verdict;
       document.getElementById('verdictAction').textContent=k.business_action_label;
-      document.getElementById('finalScore').textContent=num(k.final_market_pressure_score);
+      document.getElementById('finalScore').textContent=num(k.final_market_pressure_score)+'%';
       document.getElementById('kpis').innerHTML=[
         kpi('Tokopedia median',fmtRp(k.tokopedia_median_price_per_pack),'Indomie price per pack'),
         kpi('Shopee median',fmtRp(k.shopee_median_price_per_pack),'Indomie price per pack'),
         kpi('Social price pain',pct(k.social_price_pain_rate),'consumer voice sample'),
         kpi('Pricing power score',num(k.pricing_power_score),'0 to 100'),
-        kpi('Macro pressure score',num(k.macro_pressure_score),'proxy score'),
-        kpi('Margin risk score',num(k.margin_risk_score),'ICBP latest financial feed'),
+        kpi('Macro pressure score',num(k.macro_pressure_score)+'%','proxy score'),
+        kpi('Margin risk score',num(k.margin_risk_score)+'%','ICBP latest financial feed'),
         kpi('Platform gap',fmtRp(k.platform_gap_rupiah),'Tokopedia minus Shopee'),
         kpi('Final verdict',k.final_verdict,k.business_action_label),
       ].join('');
@@ -239,7 +239,7 @@
         item('Indomie online fair range',`Shopee median ${fmtRp(k.shopee_median_price_per_pack)} dan Tokopedia median ${fmtRp(k.tokopedia_median_price_per_pack)} per pack.`),
         item('Competitor benchmark added',`${d.competitor_positioning.length} brand dibandingkan untuk membaca pricing power.`),
         item('Consumer price pain exists',`${pct(k.social_price_pain_rate)} social sample berisi sinyal price pain.`),
-        item('Pricing power still strong',`Score ${num(k.pricing_power_score)} karena demand, rating, dan review proxy Indomie kuat.`),
+        item('Pricing power still strong',`Score ${num(k.pricing_power_score)}% karena demand, rating, dan review proxy Indomie kuat.`),
       ].join('');
       document.getElementById('risks').innerHTML=[
         item('Seller price perception', 'Seller marketplace bisa membuat brand terlihat mahal meski harga resmi belum tentu naik.', 'Risk'),
